@@ -10,7 +10,7 @@ export default {
           red: '#e74c3c',
         },
         dark: {
-          950: '#010306', // Match the footer illustration's background.
+          950: '#010306', // Backdrop behind the transparent footer illustration.
           900: '#111827',
           800: '#1f2937',
           700: '#374151',
